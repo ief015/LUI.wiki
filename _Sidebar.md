@@ -12,6 +12,10 @@ Learn the gist of LUI in 3 short tutorials:
 * [Animations]()
 * [Custom Themes]()
 
+### API
+* [lui]()
+* [Elements]()
+
 ### Elements
 * [Button]()
 * [Image]()
@@ -19,7 +23,3 @@ Learn the gist of LUI in 3 short tutorials:
 * [Text]()
 * [TextInput]()
 * [Window]()
-
-### API
-* [lui]()
-* [Elements]()
