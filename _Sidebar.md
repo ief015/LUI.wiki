@@ -1,6 +1,7 @@
 ### Quick Start
 
-Learn LUI in 3 short sections:
+Learn the gist of LUI in 3 short tutorials:
+
 1. [Setting up LUI in your game]()
 2. [Adding elements]()
 3. [Events]()
