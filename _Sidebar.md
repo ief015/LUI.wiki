@@ -6,19 +6,19 @@ Learn LUI in 3 short sections:
 3. [Quick Start - Events]()
 
 ### Tutorials
-[Create your own elements]()
-[Layouts]()
-[Animations]()
-[Custom Themes]()
+* [Create your own elements]()
+* [Layouts]()
+* [Animations]()
+* [Custom Themes]()
 
 ### Elements
-[Button]()
-[Image]()
-[Panel]()
-[Text]()
-[TextInput]()
-[Window]()
+* [Button]()
+* [Image]()
+* [Panel]()
+* [Text]()
+* [TextInput]()
+* [Window]()
 
 ### API
-[lui]()
-[Elements]()
+* [lui]()
+* [Elements]()
